@@ -1,1 +1,1 @@
-# my-ai-ap
+# my-ai-app
